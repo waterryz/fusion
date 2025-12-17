@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prime Fusion Inc — TLC Vehicle Rentals NYC</title>
+
+  <style>
+    html { scroll-behavior: smooth; }
+  </style>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: '#0F172A',
+            surface: '#111827',
+            accent: '#EAB308',
+            textMain: '#E5E7EB',
+            textMuted: '#9CA3AF',
+          },
+          fontFamily: {
+            inter: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-bg text-textMain font-inter overflow-x-hidden">
+
+<!-- ================= HEADER ================= -->
+<header class="fixed top-0 w-full bg-bg/80 backdrop-blur z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+    <div class="font-bold text-lg">Prime Fusion Inc</div>
+
+    <nav class="hidden md:flex space-x-6 text-sm">
+      <a href="#about" data-i18n="nav_about" class="hover:text-accent"></a>
+      <a href="#mission" data-i18n="nav_mission" class="hover:text-accent"></a>
+      <a href="#strategy" data-i18n="nav_strategy" class="hover:text-accent"></a>
+      <a href="#docs" data-i18n="nav_docs" class="hover:text-accent"></a>
+      <a href="#location" data-i18n="nav_location" class="hover:text-accent"></a>
+      <a href="#contacts" data-i18n="nav_contacts" class="hover:text-accent"></a>
+    </nav>
+
+    <div class="flex items-center gap-4">
+      <button onclick="setLang('ru')" class="text-sm hover:text-accent">RU</button>
+      <button onclick="setLang('en')" class="text-sm hover:text-accent">EN</button>
+      <a href="#form" data-i18n="header_cta"
+         class="bg-accent text-black px-4 py-2 rounded font-semibold"></a>
+    </div>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="relative min-h-screen flex items-center justify-center text-center px-6 pt-32 bg-cover bg-center"
+  style="background-image:url('assets/hero.jpg')">
+  <div class="absolute inset-0 bg-bg/90"></div>
+  <div class="relative z-10 max-w-3xl">
+    <h1 data-i18n="hero_title" class="text-4xl md:text-5xl font-bold text-accent mb-6"></h1>
+    <p data-i18n="hero_subtitle" class="text-textMuted mb-8"></p>
+    <a href="#form" data-i18n="hero_cta"
+       class="bg-accent text-black px-8 py-4 rounded-lg font-semibold"></a>
+    <p data-i18n="hero_note" class="text-sm text-textMuted mt-4"></p>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="py-24 px-6 scroll-mt-32">
+  <div class="max-w-5xl mx-auto">
+    <h2 data-i18n="about_title" class="text-3xl font-bold text-accent mb-6"></h2>
+    <p data-i18n="about_text" class="text-textMuted"></p>
+  </div>
+</section>
+
+<!-- ================= MISSION ================= -->
+<section id="mission" class="py-24 px-6 bg-surface scroll-mt-32">
+  <div class="max-w-5xl mx-auto">
+    <h2 data-i18n="mission_title" class="text-3xl font-bold text-accent mb-6"></h2>
+    <p data-i18n="mission_text" class="text-textMuted"></p>
+  </div>
+</section>
+
+<!-- ================= STRATEGY ================= -->
+<section id="strategy" class="py-24 px-6 scroll-mt-32">
+  <div class="max-w-5xl mx-auto">
+    <h2 data-i18n="strategy_title" class="text-3xl font-bold text-accent mb-6"></h2>
+    <p data-i18n="strategy_text" class="text-textMuted"></p>
+  </div>
+</section>
+
+<!-- ================= DOCS ================= -->
+<section id="docs" class="py-24 px-6 bg-surface scroll-mt-32">
+  <div class="max-w-5xl mx-auto">
+    <h2 data-i18n="docs_title" class="text-3xl font-bold text-accent mb-6"></h2>
+    <ul class="space-y-3">
+      <li><a href="#" data-i18n="docs_brochure" class="text-accent underline"></a></li>
+      <li><a href="#" data-i18n="docs_contract" class="text-accent underline"></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= LOCATION ================= -->
+<section id="location" class="py-24 px-6 scroll-mt-32">
+  <div class="max-w-5xl mx-auto">
+    <h2 data-i18n="location_title" class="text-3xl font-bold text-accent mb-6"></h2>
+    <p data-i18n="location_text" class="text-textMuted mb-6"></p>
+    <iframe class="w-full h-80 rounded"
+      src="https://maps.google.com/maps?q=76%20Battery%20Ave%20Brooklyn&t=&z=15&output=embed"></iframe>
+  </div>
+</section>
+
+<!-- ================= CONTACTS ================= -->
+<section id="contacts" class="py-24 px-6 bg-surface scroll-mt-32">
+  <div class="max-w-5xl mx-auto">
+    <h2 data-i18n="contacts_title" class="text-3xl font-bold text-accent mb-6"></h2>
+    <p data-i18n="contacts_text" class="text-textMuted"></p>
+  </div>
+</section>
+
+<!-- ================= FORM ================= -->
+<section id="form" class="py-24 px-6 scroll-mt-32">
+  <div class="max-w-xl mx-auto">
+    <h2 data-i18n="form_title" class="text-3xl font-bold text-accent mb-8 text-center"></h2>
+
+    <form id="applicationForm" class="space-y-4">
+      <input name="last_name" data-i18n-ph="last_name" class="w-full p-3 rounded text-black">
+      <input name="first_name" data-i18n-ph="first_name" class="w-full p-3 rounded text-black">
+      <input name="dmv" data-i18n-ph="dmv" class="w-full p-3 rounded text-black">
+      <input name="state" data-i18n-ph="state" class="w-full p-3 rounded text-black">
+      <input name="driving_years" data-i18n-ph="drive_years" class="w-full p-3 rounded text-black">
+      <input name="tlc" data-i18n-ph="tlc" class="w-full p-3 rounded text-black">
+      <input name="tlc_years" data-i18n-ph="tlc_years" class="w-full p-3 rounded text-black">
+
+      <input name="dmv_points" data-i18n-ph="dmv_points" class="w-full p-3 rounded text-black">
+      <input name="accidents" data-i18n-ph="accidents" class="w-full p-3 rounded text-black">
+      <input name="uber" data-i18n-ph="uber" class="w-full p-3 rounded text-black">
+      <input name="lyft" data-i18n-ph="lyft" class="w-full p-3 rounded text-black">
+      <input name="uber_rating" data-i18n-ph="uber_rating" class="w-full p-3 rounded text-black">
+      <input name="marital" data-i18n-ph="marital" class="w-full p-3 rounded text-black">
+      <input name="zip" data-i18n-ph="zip" class="w-full p-3 rounded text-black">
+      <input name="parking" data-i18n-ph="parking" class="w-full p-3 rounded text-black">
+      <textarea name="references" data-i18n-ph="references" class="w-full p-3 rounded text-black"></textarea>
+      <input name="russian" data-i18n-ph="russian" class="w-full p-3 rounded text-black">
+
+      <button type="submit" data-i18n="form_submit"
+        class="w-full bg-accent text-black py-3 rounded font-semibold"></button>
+    </form>
+  </div>
+</section>
+
+<footer class="bg-surface text-textMuted text-center py-10">
+  © Prime Fusion Inc
+</footer>
+
+<script>
+const T = {
+  en:{
+    nav_about:"About",nav_mission:"Mission",nav_strategy:"Strategy",
+    nav_docs:"Documents",nav_location:"Location",nav_contacts:"Contacts",
+    header_cta:"Apply",
+
+    hero_title:"Licensed TLC Vehicle Rentals in New York City",
+    hero_subtitle:"Toyota Sienna Hybrid WAV with AMT ramp.",
+    hero_cta:"Join the Waitlist",
+    hero_note:"All vehicles are currently rented",
+
+    about_title:"About the Company",
+    about_text:"Prime Fusion Inc provides licensed TLC vehicles in NYC.",
+    mission_title:"Mission",
+    mission_text:"Trust, stability and compliance.",
+    strategy_title:"Strategy",
+    strategy_text:"Long-term partnerships.",
+
+    docs_title:"Documents",
+    docs_brochure:"Company Brochure (PDF)",
+    docs_contract:"Rental Agreement (PDF)",
+
+    location_title:"Location",
+    location_text:"76 Battery Ave, Brooklyn, NY",
+
+    contacts_title:"Contacts",
+    contacts_text:"primefusion.cars@gmail.com · 347 856 9678",
+
+    form_title:"Join the Waitlist",
+    form_submit:"Submit Application",
+
+    last_name:"Last name",
+    first_name:"First name",
+    dmv:"Driver license",
+    state:"Issuing state",
+    drive_years:"Driving experience (years)",
+    tlc:"TLC license number",
+    tlc_years:"TLC experience (years)",
+    dmv_points:"DMV points",
+    accidents:"Accidents",
+    uber:"Uber account",
+    lyft:"Lyft account",
+    uber_rating:"Uber rating",
+    marital:"Marital status",
+    zip:"ZIP code",
+    parking:"Personal parking",
+    references:"References",
+    russian:"Russian language"
+  },
+  ru:{
+    nav_about:"О компании",nav_mission:"Миссия",nav_strategy:"Стратегия",
+    nav_docs:"Документы",nav_location:"Локация",nav_contacts:"Контакты",
+    header_cta:"Записаться",
+
+    hero_title:"Аренда лицензированных TLC автомобилей в Нью-Йорке",
+    hero_subtitle:"Toyota Sienna Hybrid WAV с AMT-рампой.",
+    hero_cta:"Записаться",
+    hero_note:"Все автомобили в аренде",
+
+    about_title:"О компании",
+    about_text:"Prime Fusion Inc — аренда TLC авто.",
+    mission_title:"Миссия",
+    mission_text:"Доверие и стабильность.",
+    strategy_title:"Стратегия",
+    strategy_text:"Долгосрочное партнёрство.",
+
+    docs_title:"Документы",
+    docs_brochure:"Брошюра компании",
+    docs_contract:"Договор аренды",
+
+    location_title:"Локация",
+    location_text:"76 Battery Ave, Brooklyn, NY",
+
+    contacts_title:"Контакты",
+    contacts_text:"primefusion.cars@gmail.com · 347 856 9678",
+
+    form_title:"Записаться на бронирование",
+    form_submit:"Отправить заявку",
+
+    last_name:"Фамилия",
+    first_name:"Имя",
+    dmv:"Водительское удостоверение",
+    state:"Штат выдачи",
+    drive_years:"Стаж вождения",
+    tlc:"TLC лицензия",
+    tlc_years:"Стаж TLC",
+    dmv_points:"Поинты DMV",
+    accidents:"Аварии",
+    uber:"Uber аккаунт",
+    lyft:"Lyft аккаунт",
+    uber_rating:"Рейтинг Uber",
+    marital:"Семейное положение",
+    zip:"ZIP код",
+    parking:"Паркинг",
+    references:"Рекомендации",
+    russian:"Русский язык"
+  }
+};
+
+function applyLang(l){
+  document.querySelectorAll('[data-i18n]').forEach(e=>e.textContent=T[l][e.dataset.i18n]);
+  document.querySelectorAll('[data-i18n-ph]').forEach(e=>e.placeholder=T[l][e.dataset.i18nPh]);
+  localStorage.setItem('lang',l);
+}
+applyLang(localStorage.getItem('lang')||'ru');
+function setLang(l){applyLang(l)}
+</script>
+
+</body>
+</html>

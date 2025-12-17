@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prime Fusion Inc — TLC Vehicle Rentals NYC</title>
+  <meta name="description" content="Prime Fusion Inc provides licensed TLC vehicle rentals in New York City. Toyota Sienna Hybrid WAV. Waitlist available." />
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: '#0F172A',
+            surface: '#111827',
+            accent: '#EAB308',
+            textMain: '#E5E7EB',
+            textMuted: '#9CA3AF',
+          },
+          fontFamily: {
+            inter: ['Inter', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-bg text-textMain font-inter">
+<style>
+  html {
+    scroll-behavior: smooth;
+  }
+</style>
+
+<!-- ================= HEADER TEMPLATE ================= -->
+<template id="header-template">
+  <header class="fixed top-0 w-full bg-bg/80 backdrop-blur z-50">
+    <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+      <div class="font-bold text-lg">Prime Fusion Inc</div>
+
+      <nav class="hidden md:flex space-x-6 text-sm">
+        <a href="#about" class="hover:text-accent">About</a>
+        <a href="#mission" class="hover:text-accent">Mission</a>
+        <a href="#strategy" class="hover:text-accent">Strategy</a>
+        <a href="#docs" class="hover:text-accent">Documents</a>
+        <a href="#location" class="hover:text-accent">Location</a>
+        <a href="#contacts" class="hover:text-accent">Contacts</a>
+      </nav>
+
+      <div class="flex items-center gap-4">
+        <a href="index.html" class="text-sm text-textMuted hover:text-accent">RU</a>
+        <a href="#form" class="bg-accent text-black px-4 py-2 rounded font-semibold">
+          Apply
+        </a>
+      </div>
+    </div>
+  </header>
+</template>
+
+<!-- ================= FOOTER TEMPLATE ================= -->
+<template id="footer-template">
+  <footer class="bg-surface text-textMuted text-center py-10 mt-32">
+    © Prime Fusion Inc
+  </footer>
+</template>
+
+<!-- HEADER -->
+<div id="header-slot"></div>
+
+<!-- ================= HERO ================= -->
+<section class="min-h-screen flex items-center justify-center text-center px-6 pt-32">
+  <div class="max-w-3xl">
+    <h1 class="text-4xl md:text-5xl font-bold text-accent mb-6">
+      Licensed TLC Vehicle Rentals in New York City
+    </h1>
+    <p class="text-textMuted mb-8">
+      Toyota Sienna Hybrid WAV with AMT ramp. Transparent terms. Long-term partnership.
+    </p>
+    <a href="#form" class="bg-accent text-black px-8 py-4 rounded-lg font-semibold">
+      Join the Waitlist
+    </a>
+    <p class="text-sm text-textMuted mt-4">
+      All vehicles are currently rented
+    </p>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="py-24 px-6">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl font-bold text-accent mb-6">About the Company</h2>
+    <p class="text-textMuted leading-relaxed">
+      Prime Fusion Inc is a specialized company providing licensed TLC vehicle rentals
+      in New York City. Our fleet consists of modern Toyota Sienna Hybrid WAV vehicles,
+      equipped with AMT ramps and adapted for stable and safe operation in a
+      high-demand metropolitan environment.
+    </p>
+  </div>
+</section>
+
+<!-- ================= MISSION ================= -->
+<section id="mission" class="py-24 px-6 bg-surface">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl font-bold text-accent mb-6">Mission</h2>
+    <p class="text-textMuted leading-relaxed">
+      To establish a high standard of trust and professional cooperation between
+      vehicle owners and drivers, ensuring predictability, operational stability,
+      and full compliance with TLC industry requirements.
+    </p>
+  </div>
+</section>
+
+<!-- ================= STRATEGY ================= -->
+<section id="strategy" class="py-24 px-6">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl font-bold text-accent mb-6">Strategy</h2>
+    <p class="text-textMuted leading-relaxed">
+      Prime Fusion Inc focuses on sustainable growth and the development of a
+      long-term partnership ecosystem. We avoid short-term profit maximization
+      through inflated rates or reduced maintenance. Instead, we provide reliable,
+      well-maintained vehicles at competitive pricing, fostering long-term driver
+      loyalty aligned with our corporate values.
+    </p>
+  </div>
+</section>
+
+<!-- ================= DOCUMENTS ================= -->
+<section id="docs" class="py-24 px-6 bg-surface">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl font-bold text-accent mb-6">Documents</h2>
+    <ul class="space-y-4">
+      <li>
+        <a href="assets/brochure.pdf" target="_blank" class="text-accent hover:underline">
+          Prime Fusion Inc Brochure (PDF)
+        </a>
+      </li>
+      <li>
+        <a href="assets/contract.pdf" target="_blank" class="text-accent hover:underline">
+          Vehicle Rental Agreement (PDF)
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= LOCATION ================= -->
+<section id="location" class="py-24 px-6">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl font-bold text-accent mb-6">Location</h2>
+    <p class="text-textMuted mb-6">
+      76 Battery Ave, Brooklyn, NY 11228<br>
+      Vehicle pickup and return, as well as supplies distribution, are available
+      by prior appointment only.
+    </p>
+
+    <div class="rounded-lg overflow-hidden">
+      <iframe
+        class="w-full h-80"
+        src="https://maps.google.com/maps?q=76%20Battery%20Ave%20Brooklyn&t=&z=15&ie=UTF8&iwloc=&output=embed">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACTS ================= -->
+<section id="contacts" class="py-24 px-6 bg-surface">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-3xl font-bold text-accent mb-6">Contacts</h2>
+    <ul class="space-y-2 text-textMuted">
+      <li>Email:
+        <a href="mailto:primefusion.cars@gmail.com" class="text-accent">
+          primefusion.cars@gmail.com
+        </a>
+      </li>
+      <li>Phone (SMS): +1 347 856 9678</li>
+      <li>WhatsApp: +1 347 856 9678</li>
+      <li>Telegram: +1 347 856 9678</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= FORM ================= -->
+<section id="form" class="py-24 px-6">
+  <div class="max-w-xl mx-auto">
+    <h2 class="text-3xl font-bold text-accent mb-8 text-center">
+      Join the Waitlist
+    </h2>
+
+    <form class="space-y-4">
+      <!-- REQUIRED -->
+      <input required placeholder="Last Name" class="w-full p-3 rounded text-black">
+      <input required placeholder="First Name" class="w-full p-3 rounded text-black">
+      <input required placeholder="Driver License Number (DMV)" class="w-full p-3 rounded text-black">
+      <input required placeholder="Issuing State" class="w-full p-3 rounded text-black">
+      <input type="number" required placeholder="Driving Experience (years)" class="w-full p-3 rounded text-black">
+      <input required placeholder="TLC License Number" class="w-full p-3 rounded text-black">
+      <input type="number" required placeholder="TLC Experience (years)" class="w-full p-3 rounded text-black">
+
+      <!-- OPTIONAL -->
+      <input type="number" placeholder="DMV Points" class="w-full p-3 rounded text-black">
+      <textarea placeholder="Accidents in the last 3–5 years" class="w-full p-3 rounded text-black"></textarea>
+      <input placeholder="Active Uber Account" class="w-full p-3 rounded text-black">
+      <input placeholder="Active Lyft Account" class="w-full p-3 rounded text-black">
+      <input placeholder="Uber Rating" class="w-full p-3 rounded text-black">
+      <input placeholder="Marital Status" class="w-full p-3 rounded text-black">
+      <input placeholder="ZIP Code" class="w-full p-3 rounded text-black">
+      <input placeholder="Personal Parking Availability" class="w-full p-3 rounded text-black">
+      <textarea placeholder="References from previous lessors" class="w-full p-3 rounded text-black"></textarea>
+      <input placeholder="Russian Language Proficiency" class="w-full p-3 rounded text-black">
+
+      <button class="w-full bg-accent text-black py-3 rounded-lg font-semibold">
+        Submit Application
+      </button>
+    </form>
+
+    <p class="text-sm text-textMuted text-center mt-4">
+      Thank you! Your application has been received. We will contact you as soon as
+      a vehicle becomes available.
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<div id="footer-slot"></div>
+
+<!-- ================= JS ================= -->
+<script>
+  document.getElementById('header-slot')
+    .appendChild(document.getElementById('header-template').content.cloneNode(true));
+  document.getElementById('footer-slot')
+    .appendChild(document.getElementById('footer-template').content.cloneNode(true));
+</script>
+
+</body>
+</html>
